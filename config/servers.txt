@@ -7,7 +7,6 @@
 11519 # TELE AG, Leipzig
 17137 # Cronon GmbH, Berlin
 4556  # TNG Stadtnetz GmbH, Kiel
-14014 # Hiper, Copenhagen
 69560 # Eins Energie in Sachsen, Chemnitz
 39849 # LanTech, Szczecin
 44599 # Stadtwerke Lübeck GmbH, Lübeck
